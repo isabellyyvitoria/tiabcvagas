@@ -4,7 +4,7 @@ O ABC tem vagas de TI. Agora elas vão ter um endereço.
 
 O TIABC Vagas é um projeto independente que reúne vagas de tecnologia do ABC Paulista em um só lugar, para quem procura trabalho na área não precisar garimpar dezenas de sites e redes sociais.
 
-Fundado por Isabelly Santos em outubro de 2026, o projeto nasceu para organizar as oportunidades de tecnologia da região e facilitar o encontro entre quem procura uma vaga e as empresas que contratam no ABC.
+Fundado por Isabelly Santos em dezembro de 2026, o projeto nasceu para organizar as oportunidades de tecnologia da região e facilitar o encontro entre quem procura uma vaga e as empresas que contratam no ABC.
 
 ## Onde atuamos
 
